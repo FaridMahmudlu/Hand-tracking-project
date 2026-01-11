@@ -1,0 +1,16 @@
+# build outputs
+/build/
+/exports/
+/vcpkg/
+/run.log
+*.log
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.sln
+*.vcxproj*
+*.vcxproj.filters
+*.vcxproj.user
